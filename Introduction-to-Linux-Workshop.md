@@ -1,14 +1,5 @@
----
-title: 'RNA-Seq Workshop Sep 21, 2021 Handout'
-disqus: hackmd
----
-
 RNA-Seq Workshop Sep 21, 2021 Handout
 ===
-
-# Table of Contents
-
-[TOC]
 
 # Session 1 (Alex)
 
