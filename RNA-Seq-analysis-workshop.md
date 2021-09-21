@@ -1,10 +1,6 @@
 RNA-Seq Workshop Handout
 ===
 
-## Table of Contents
-
-[TOC]
-
 ## Session-1
 
 ### 1. Login to HTC
