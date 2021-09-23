@@ -147,7 +147,7 @@ fastqc -o $out $fastq/${SLURM_ARRAY_TASK_ID}*_2.fastq.gz
 b.	Modify the following lines in the script
 * *line 8:* Add your email id in the script (this should be done for all scripts) 
 * *lines 18&19:* Modify the fastq and out variables, to include the correct paths.
-```
+```bash
 fastq=~/rna_wkshop/Data/Raw/
 out=~/rna_wkshop/QC/FastQC/Raw
 ```
@@ -278,7 +278,7 @@ cutadapt.job  OUT
 abc46: Cutadapt$ vim cutadapt.job
 ```
 cutadapt.job
-```gherkin=
+```bash
 #! /bin/bash
 #SBATCH -N 1
 #SBATCH -J cutadapt
@@ -320,7 +320,7 @@ cutadapt -m 25 -q 15 \
 b.	Modify the following lines in the script
 * *line9:* Add your email id in the script (this should be done for all scripts) 
 * *lines 18&19:* Modify the fastq and out variables, to include the correct paths.
-```
+```bash
 fastq=~/rna_wkshop/Data/Raw
 out=~/rna_wkshop/Data/Cutadapt
 ```
@@ -345,7 +345,7 @@ hisat2.job  OUT
 abc46: Hisat2$ vim hisat2.job
 ```
 hisat2.job
-```gherkin=
+```bash
 #! /bin/bash
 #SBATCH -N 1
 #SBATCH -J HISAT2
@@ -395,7 +395,7 @@ samtools view -@ 3 -h -o $out/${sample}.bam $out/${sample}.sam
 b.	Modify the following lines in the script
 * *line 9:* Add your email id in the script (this should be done for all scripts) 
 * *lines 22&23:* Modify the trimfastq and out variables, to include the correct paths.
-```
+```bash
 trimfastq=~/rna_wkshop/Data/Cutadapt
 out=~/rna_wkshop/Mapping/Hisat2
 ```
@@ -496,7 +496,7 @@ OUT  salmon.job
 abc46: Salmon$ vim salmon.job
 ```
 **salmon.job**
-```gherkin=
+```bash
 #! /bin/bash
 #SBATCH -N 1
 #SBATCH -J SALMON
@@ -543,7 +543,7 @@ b.	Modify the following lines in the script
 * *line 9:* Add your email id in the script (this should be done for all scripts) 
 * *lines 21 & 22:* Modify the fastq and out variables, to include the correct paths.
 
-```
+```bash
 fastq=~/rna_wkshop/Data/Cutadapt
 out=~/rna_wkshop/Mapping/Salmon
 ```
@@ -569,7 +569,7 @@ htseq.job  OUT
 abc46: HT-Seq$ vim htseq.job 
 ```
 htseq.job
-```gherkin=
+```bash
 #! /bin/bash
 #SBATCH -N 1
 #SBATCH -t 1:00:00
@@ -614,7 +614,7 @@ htseq-count -f bam \
 b.	Modify the following lines in the script
 * *line 9:* Add your email id in the script (this should be done for all scripts) 
 * *lines 20&21:* Modify the fastq and out variables, to include the correct paths.
-```
+```bash
 BAMs=~/rna_wkshop/Mapping/Hisat2
 out=~/rna_wkshop/Counts/HT-Seq
 ```
@@ -639,7 +639,7 @@ fCounts.job  OUT
 abc46: featureCounts$ vim fCounts.job 
 ```
 fCounts.job
-```gherkin=
+```bash
 #! /bin/bash
 #SBATCH -N 1
 #SBATCH -J featCounts
@@ -685,7 +685,7 @@ featureCounts -t exon \
 b.	Modify the following lines in the script
 * *line 8:* Add your email id in the script (this should be done for all scripts) 
 * *lines 19&20:* Modify the out and BAM variables, to include the correct paths.
-```
+```bash
 out=~/rna_wkshop/Counts/FCounts
 BAM=~/rna_wkshop/Mapping/Hisat2
 ```
