@@ -110,7 +110,7 @@ abc46: FastQC$ vim fastqc.job
 ```
 
 fastqc.job
-```gherkin=
+```bash
 #!/bin/bash
 #SBATCH -J fastqc
 #SBATCH -c 1
