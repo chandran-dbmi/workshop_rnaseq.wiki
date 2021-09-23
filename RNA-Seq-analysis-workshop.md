@@ -18,7 +18,7 @@ abc46@htc.crc.pitt.edu's password:
 Last login: Thu Oct 22 11:19:07 2020 from sremote-10-195-22-76.vpn.pitt.edu
 ```
 
-If you need more details on HTC login, you can use [this](https://hackmd.io/0M53ndGMTh2Y-8wT8JwRpQ#1-HTC-login) handout from the first part of the workshop.
+If you need more details on HTC login, you can use [this](https://github.com/chandran-dbmi/workshop_rnaseq/wiki/Introduction-to-Linux-Workshop) handout from the first part of the workshop.
 ### 2. Transfer fastq files to your login node
 a.	Go to your login node and then create a folder called rna_wkshop for analysis. Under the folder create the following sub-folders as well.
 ```
@@ -139,10 +139,10 @@ mkdir -p $out
 fastqc -o $out $fastq/${SLURM_ARRAY_TASK_ID}*_1.fastq.gz
 fastqc -o $out $fastq/${SLURM_ARRAY_TASK_ID}*_2.fastq.gz
 ```
-:::info
-1. When you open Vim for the first time, you will be in command mode. 
-2. To make changes to the document using Vim, you need to go *insert* mode, by hitting the key **'i'**
-:::
+
+> 1. When you open Vim for the first time, you will be in command mode. 
+> 2. To make changes to the document using Vim, you need to go *insert* mode, by hitting the key **'i'**
+
 
 b.	Modify the following lines in the script
 * *line 8:* Add your email id in the script (this should be done for all scripts) 
@@ -151,11 +151,11 @@ b.	Modify the following lines in the script
 fastq=~/rna_wkshop/Data/Raw/
 out=~/rna_wkshop/QC/FastQC/Raw
 ```
-:::info
-To save the changes you made and quit Vim, do the following:
-1. Hit <Esc> key, to go to command mode in Vim
-2. Type :wq and then hit <enter>
-:::
+
+> To save the changes you made and quit Vim, do the following:
+> 1. Hit <Esc> key, to go to command mode in Vim
+> 2. Type :wq and then hit <enter>
+
 
 More command options for Vim are available [here](https://hackmd.io/0M53ndGMTh2Y-8wT8JwRpQ#5-Unix-Tutorial-Vim-Editor) from the first session of the RNA-Seq workshop.
 
